@@ -1,0 +1,10 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+*.apk
+.kotlin/
+
+# Personal artwork and app name (not redistributable) — see README
+private/

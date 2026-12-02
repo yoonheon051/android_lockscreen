@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Owl Lockscreen</string>
+    <string name="wallpaper_desc">한국시간에 맞춰 낮과 밤이 바뀌고, 알림이 오면 부엉이가 앱 아이콘을 물고 있어요.</string>
+</resources>
